@@ -1,3 +1,5 @@
+<img width="1920" height="1020" alt="Screenshot 2026-11-24 182647" src="https://github.com/user-attachments/assets/6b7ba90e-eb85-4edd-80b1-8bd9c267dd06" />
+<img width="1920" height="1020" alt="Screenshot 2026-11-24 182647" src="https://github.com/user-attachments/assets/11b51277-844c-4a3f-837c-536d3b59d693" />
 # Smart File Organizer – Complete Edition
 
 A Python desktop application for organizing, searching, analyzing and managing local files. Built with Tkinter, SQLite and practical Data Structures and Algorithms.
